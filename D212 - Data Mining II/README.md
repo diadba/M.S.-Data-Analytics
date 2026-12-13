@@ -41,9 +41,9 @@ Mines a market-basket dataset of patient prescriptions for medications that are 
 
 ## Competencies
 
-- **Clustering techniques** (4030.6.4): The graduate applies clustering techniques to accurately predict outcomes of interest.
-- **Dimension reduction methods** (4030.6.5): The graduate implements dimension reduction methods to identify significant variables.
-- **Pattern prediction** (4030.6.6): The graduate predicts patterns in data using association rules and lift analysis.
+- **Clustering techniques:** The graduate applies clustering techniques to accurately predict outcomes of interest.
+- **Dimension reduction methods:** The graduate implements dimension reduction methods to identify significant variables.
+- **Pattern prediction:** The graduate predicts patterns in data using association rules and lift analysis.
 
 ---
 

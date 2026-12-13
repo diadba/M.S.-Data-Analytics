@@ -27,9 +27,9 @@ Prepares a raw dataset of 10,000 hospital patients for later analysis, framed ar
 
 ## Competencies
 
-- **4030.3.1:** The graduate predicts potential obstacles in data analytics based on the quality of data provided.
-- **4030.3.2:** The graduate prepares data for analysis to address organizational needs.
-- **4030.3.3:** The graduate writes reusable code to manipulate and clean data in preparation for analysis.
+- The graduate predicts potential obstacles in data analytics based on the quality of data provided.
+- The graduate prepares data for analysis to address organizational needs.
+- The graduate writes reusable code to manipulate and clean data in preparation for analysis.
 
 ---
 

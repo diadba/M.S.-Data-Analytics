@@ -24,7 +24,7 @@ A full research study asking whether environmental and seasonal factors (weather
 
 ## Competencies
 
-- **Capstone** (981.1.1): The graduate integrates and synthesizes competencies from across the degree program and thereby demonstrates the ability to participate in and contribute value to the chosen professional field.
+- **Capstone:** The graduate integrates and synthesizes competencies from across the degree program and thereby demonstrates the ability to participate in and contribute value to the chosen professional field.
 
 ---
 

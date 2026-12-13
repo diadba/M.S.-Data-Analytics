@@ -34,9 +34,9 @@ Classifies Yelp restaurant reviews as positive or negative.
 
 ## Competencies
 
-- **Constructing neural networks** (4030.7.1): The graduate builds neural networks in the context of machine-learning modeling.
-- **Time series analysis** (4030.7.2): The graduate applies time series models in generating forecasts.
-- **Natural language processing** (4030.7.3): The graduate extracts insights from text data using effective and appropriate natural language processing (NLP) models.
+- **Constructing neural networks:** The graduate builds neural networks in the context of machine-learning modeling.
+- **Time series analysis:** The graduate applies time series models in generating forecasts.
+- **Natural language processing:** The graduate extracts insights from text data using effective and appropriate natural language processing (NLP) models.
 
 ---
 

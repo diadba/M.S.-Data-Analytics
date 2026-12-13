@@ -47,7 +47,7 @@ Every project includes the Jupyter notebook (viewable right on GitHub), the writ
 
 - **Original submissions are unchanged.** Every notebook, report and dataset is kept as it was submitted.
 - **Course Materials folders** hold the datasets and data dictionaries WGU provided for each assignment. Course overviews and competency statements on each course page are WGU's own wording.
-- **Grades:** WGU courses are pass/fail. WGU's [transfer guidance](https://www.wgu.edu/admissions/transfers.html) states that a passed course is equivalent to a grade between 3.0 and 4.0 on a 4.0 scale.
+- **Grades:** per WGU's [transfer guidance](https://www.wgu.edu/admissions/transfers.html): "This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
 
 ## Related
 

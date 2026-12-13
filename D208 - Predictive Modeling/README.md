@@ -34,9 +34,9 @@ Models which factors drive **patient readmission**, a yes/no outcome.
 
 ## Competencies
 
-- **Logistic regression** (4030.5.1): The graduate employs logistic regression algorithms in describing phenomena.
-- **Multiple regression** (4030.5.2): The graduate employs multiple regression algorithms with categorical and numerical predictors in describing phenomena.
-- **Regression implications** (4030.5.3): The graduate makes assertions based on regression modeling.
+- **Logistic regression:** The graduate employs logistic regression algorithms in describing phenomena.
+- **Multiple regression:** The graduate employs multiple regression algorithms with categorical and numerical predictors in describing phenomena.
+- **Regression implications:** The graduate makes assertions based on regression modeling.
 
 ---
 

@@ -16,8 +16,8 @@
 
 ## Competencies
 
-- **Advanced SQL operations** (4034.4.1): The graduate applies advanced SQL operations to integrate multiple data sources.
-- **Explore data** (4034.4.2): The graduate explores data acquisition.
+- **Advanced SQL operations:** The graduate applies advanced SQL operations to integrate multiple data sources.
+- **Explore data:** The graduate explores data acquisition.
 
 ---
 

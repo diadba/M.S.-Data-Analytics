@@ -36,9 +36,9 @@ Uses a random forest to analyze patient demographics, medical history and hospit
 
 ## Competencies
 
-- **Classification data mining models** (4030.6.1): The graduate applies observations to appropriate classes and categories using classification models.
-- **Predictive data mining models** (4030.6.2): The graduate implements prediction data mining models to find hard-to-spot relationships among variables.
-- **Data mining model performance** (4030.6.3): The graduate evaluates data mining model performance for precision, accuracy, and model comparison.
+- **Classification data mining models:** The graduate applies observations to appropriate classes and categories using classification models.
+- **Predictive data mining models:** The graduate implements prediction data mining models to find hard-to-spot relationships among variables.
+- **Data mining model performance:** The graduate evaluates data mining model performance for precision, accuracy, and model comparison.
 
 ---
 

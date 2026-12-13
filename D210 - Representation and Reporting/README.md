@@ -16,7 +16,7 @@ An interactive Tableau dashboard for hospital executives without a technical bac
 
 **Built with:** Tableau.
 
-**Open it:** download `D210PA.twbx` and open it in the free [Tableau Reader](https://www.tableau.com/products/reader) or Tableau Public, then select the **Medical Dashboard** tab.
+**Open it:** download `D210PA.twbx`, open it in Tableau, and select the **Medical Dashboard** tab. The Part 1 paper has step-by-step installation and navigation instructions.
 
 ## Files
 
@@ -31,9 +31,9 @@ An interactive Tableau dashboard for hospital executives without a technical bac
 
 ## Competencies
 
-- **Storytelling with data** (4033.2.1): The graduate communicates data insights to technical and nontechnical audiences.
-- **Data visualizations and representations** (4033.2.2): The graduate creates data representations to offer insight into an organizational problem.
-- **Dashboards** (4033.2.3): The graduate designs interactive dashboards to support executive decision-making.
+- **Storytelling with data:** The graduate communicates data insights to technical and nontechnical audiences.
+- **Data visualizations and representations:** The graduate creates data representations to offer insight into an organizational problem.
+- **Dashboards:** The graduate designs interactive dashboards to support executive decision-making.
 
 ---
 

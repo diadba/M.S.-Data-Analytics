@@ -26,8 +26,8 @@ Tests whether the way a patient was first admitted (emergency, elective or obser
 
 ## Competencies
 
-- **Data interpretation** (4030.04.01): The graduate interprets central tendency, correlations, and variations to inform organizational decisions.
-- **Conducting parametric testing** (4030.04.02): The graduate conducts parametric hypothesis testing.
+- **Data interpretation:** The graduate interprets central tendency, correlations, and variations to inform organizational decisions.
+- **Conducting parametric testing:** The graduate conducts parametric hypothesis testing.
 
 ---
 
