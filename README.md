@@ -53,4 +53,4 @@ Every project includes the Jupyter notebook (viewable right on GitHub), the writ
 ## Related
 
 - [B.S. Computer Science](https://github.com/diadba/B.S.-Computer-Science)
-- [Ph.D. Computer Science](https://github.com/diadba/Ph.D.-Computer-Science)
+- [Ph.D. Computer Science (coursework)](https://github.com/diadba/Ph.D.-Computer-Science)
