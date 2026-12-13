@@ -1,29 +1,25 @@
-Course Overview:
+# D205 – Data Acquisition
 
-Data Acquisition builds proficiency in Structured Query Lanagage (SQL) and the initial stages of the data analytics lifecycle. The course introduces relational databases. Students gain concrete skills in data transference and database manipulation.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> Data Acquisition builds proficiency in Structured Query Language (SQL) and the initial stages of the data analytics lifecycle. The course introduces relational databases. Students gain concrete skills in data transference and database manipulation.
+>
+> *WGU course description*
 
-- 4034.3.1: Dimension, Quality Relations, and Limitations.
-	- The graduate examines the data available for analysis to determine their dimension, quality, relations, and limitations.
+**How it was completed:** by transferring in my **Oracle Database SQL Certified Associate** certification (OCA, earned January 2024). The same certification also satisfied [D211 – Advanced Data Acquisition](../D211%20-%20Advanced%20Data%20Acquisition).
 
-- 4034.3.2: Physical Data Models.
-	- The graduate implements physical data models.
+## Files
 
-- 4034.3.3: Table Operations.
-	- The graduate performs table operations and queries within the context of data acquisition for analysis.
-<br /><br />
+| File | Description |
+|---|---|
+| [OCASQL12C - Coots, Anthony.pdf](OCASQL12C%20-%20Coots,%20Anthony.pdf) | Oracle Database SQL Certified Associate certificate |
 
-Passing Metric:
+## Competencies
 
-- This course was satisfied by transferring in the field certification "OCASQL12C - Coots, Anthony.pdf".<br /><br />
-	- **OCASQL12C**: Oracle Database SQL Certified Associate certification from Oracle University.
-<br /><br />
+- **Dimension, quality, relations and limitations** (4034.3.1): The graduate examines the data available for analysis to determine their dimension, quality, relations, and limitations.
+- **Physical data models** (4034.3.2): The graduate implements physical data models.
+- **Table operations** (4034.3.3): The graduate performs table operations and queries within the context of data acquisition for analysis.
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+---
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+[← All courses](../README.md)

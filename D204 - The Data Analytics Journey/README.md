@@ -1,23 +1,22 @@
-Course Overview:
+# D204 – The Data Analytics Journey
 
-The Data Analytics Journey gives an overview of the entire analytics life cycle. Learners gain fluency in data analytics terminology, tools, and techniques. The course contextualizes the data analytics journey firmly with organizational metrics and requirements to position graduates to answer key questions for businesses and other employers.
-<br /><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> The Data Analytics Journey gives an overview of the entire analytics life cycle. Learners gain fluency in data analytics terminology, tools, and techniques. The course contextualizes the data analytics journey firmly with organizational metrics and requirements to position graduates to answer key questions for businesses and other employers.
+>
+> *WGU course description*
 
-- The Data Analytics Life Cycle.
-- Organizational Needs.
-- Project Planning.
-- Data Analytics Tools and Techniques.
-<br /><br />
+**How it was completed:** objective exam. This was the only course in the program completed by exam; the others were completed with projects or certifications.
 
-Passing Metric:
-This course was satisfied via competent exam score. This course was the only course that was satisfied by exam only, all other courses are of project submission.
-<br /><br />
+No files are included for this course.
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+## Competencies
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+- The data analytics life cycle
+- Organizational needs
+- Project planning
+- Data analytics tools and techniques
+
+---
+
+[← All courses](../README.md)

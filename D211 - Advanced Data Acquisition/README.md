@@ -1,24 +1,24 @@
-Course Overview:
+# D211 – Advanced Data Acquisition
 
-Advanced Data Acquisition enhances theoretical and SQL skills infurthering the data analytics life cycle. This course covers advanced SQL operations, aggregating data, and acquiring data from various sources in support of core organizational needs.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> Advanced Data Acquisition enhances theoretical and SQL skills in furthering the data analytics life cycle. This course covers advanced SQL operations, aggregating data, and acquiring data from various sources in support of core organizational needs.
+>
+> *WGU course description*
 
-- 4034.4.1: Advanced SQL Operations.
-	- The graduate applies advanced SQL operations to integrate multiple data sources.
+**How it was completed:** by transferring in my **Oracle Database SQL Certified Associate** certification, the same one used for [D205 – Data Acquisition](../D205%20-%20Data%20Acquisition).
 
-- 4034.4.2: Explore Data.
-	- The graduate explores data acquisition.
-<br /><br />
+## Files
 
-Passing Metric:
-This course was satisfied by transferring in the field certification "OCASQL12C - Coots, Anthony.pdf".
-<br /><br />
+| File | Description |
+|---|---|
+| [OCASQL12C - Coots, Anthony.pdf](OCASQL12C%20-%20Coots,%20Anthony.pdf) | Oracle Database SQL Certified Associate certificate |
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+## Competencies
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+- **Advanced SQL operations** (4034.4.1): The graduate applies advanced SQL operations to integrate multiple data sources.
+- **Explore data** (4034.4.2): The graduate explores data acquisition.
+
+---
+
+[← All courses](../README.md)

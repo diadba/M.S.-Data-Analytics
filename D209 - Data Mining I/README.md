@@ -1,27 +1,45 @@
-Course Overview:
+# D209 – Data Mining I
 
-Data Mining I expands predictive modeling into nonlinear dimensions, enhancing the capabilities and effectiveness of the data analytics lifecycle. In this course, learners implement supervised models - specifically classification and prediction data mining models - to unearth relationships among variables that are not apparent with more surface-level techniques. The course provides frameworks for assessing models' sensitivity and specificity.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> Data Mining I expands predictive modeling into nonlinear dimensions, enhancing the capabilities and effectiveness of the data analytics lifecycle. In this course, learners implement supervised models - specifically classification and prediction data mining models - to unearth relationships among variables that are not apparent with more surface-level techniques. The course provides frameworks for assessing models' sensitivity and specificity.
+>
+> *WGU course description*
 
-- 4030.5.1: Classification Data Mining Models.
-	- The graduate applies observations to appropriate classes and categories using classification models.
+## Task 1: Classification with k-Nearest Neighbors
 
-- 4030.5.2: Predictive Data Mining Models.
-	- The graduate implements prediction data mining models to find hard-to-spot relationships among variables.
+Predicts **patient readmission** from demographic, medical-condition and hospital-service features.
 
-- 4030.5.3: Data Mining Model Performance.
-	- The graduate evaluates data mining model performance for precision, accuracy, and model comparison.
-<br /><br />
+- Scales the features, splits the data into training and test sets, and tunes the number of neighbors.
+- **Result:** 97.65% accuracy and an AUC of 0.9966 on the test set, evaluated with a confusion matrix and an ROC curve.
 
-Passing Metric:
-This course was satisfied by submission of a perfomance assessment. The submission files can be found in the '*Course Materials*', '*Task 1 - Classification Analysis*', and '*Task 2 - Predictive Analysis*' subrepositories.
-<br /><br />
+## Task 2: Prediction with a Random Forest
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+Uses a random forest to analyze patient demographics, medical history and hospital services, with the aim of both predicting and reducing readmission after discharge.
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+- Builds a random forest regressor, tunes its hyperparameters with a grid search, and visualizes individual decision trees (`Trees.png`).
+- **Result:** a mean squared error of 0.02 on the test set.
+
+**Built with:** Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter.
+
+## Files
+
+| File | Description |
+|---|---|
+| [Task 1 - Classification Analysis/D209PA1.ipynb](Task%201%20-%20Classification%20Analysis/D209PA1.ipynb) | KNN notebook |
+| [Task 1 - Classification Analysis/D209PA1.pdf](Task%201%20-%20Classification%20Analysis/D209PA1.pdf) | KNN notebook as a PDF report |
+| [Task 2 - Predictive Analysis/D209PA2.ipynb](Task%202%20-%20Predictive%20Analysis/D209PA2.ipynb) | Random forest notebook |
+| [Task 2 - Predictive Analysis/D209PA2.pdf](Task%202%20-%20Predictive%20Analysis/D209PA2.pdf) | Random forest notebook as a PDF report |
+| [Task 2 - Predictive Analysis/Trees.png](Task%202%20-%20Predictive%20Analysis/Trees.png) | Decision trees from the random forest |
+| Task folders, `*.csv` | Prepared dataset and the training/test splits used by each model |
+| [Course Materials/](Course%20Materials) | WGU-provided dataset and data dictionary |
+
+## Competencies
+
+- **Classification data mining models** (4030.6.1): The graduate applies observations to appropriate classes and categories using classification models.
+- **Predictive data mining models** (4030.6.2): The graduate implements prediction data mining models to find hard-to-spot relationships among variables.
+- **Data mining model performance** (4030.6.3): The graduate evaluates data mining model performance for precision, accuracy, and model comparison.
+
+---
+
+[← All courses](../README.md)

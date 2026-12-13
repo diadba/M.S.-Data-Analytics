@@ -1,24 +1,34 @@
-Course Overview:
+# D207 – Exploratory Data Analysis
 
-Exploratory Data Analysis covers statistical principles supporting the data analytics life cycle. Students in this course compute and interpret measures of central tendency, correlations, and variation. The course introduces hypothesis testing, focusing on application for parametric tests, and addresses communication skills and tools to explain an analyst's findings to others within an organization.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> Exploratory Data Analysis covers statistical principles supporting the data analytics life cycle. Students in this course compute and interpret measures of central tendency, correlations, and variation. The course introduces hypothesis testing, focusing on application for parametric tests, and addresses communication skills and tools to explain an analyst's findings to others within an organization.
+>
+> *WGU course description*
 
-- 4030.04.01: Data Interpretation.
-	- The graduate interprets central tendency, correlations, and variations to inform organizational decisions.
+## Project: Admission Type and Readmission
 
-- 4030.04.02: Conducting Parametric Testing.
-	- The graduate conducts parametric hypothesis testing.
-<br /><br />
+Tests whether the way a patient was first admitted (emergency, elective or observation) is related to whether they were readmitted.
 
-Passing Metric:
-This course was satisfied by submission of a perfomance assessment. The submission files can be found in the '*Course Materials*' and '*Task 1 - EDA, Exploratory Data Analysis*' subrepositories.
-<br /><br />
+- **Chi-square test of independence**, chosen because both variables are categorical. Includes the reasoning for this choice over t-tests and ANOVA.
+- **Result:** a p-value of 0.143, above the 0.05 threshold, so the test fails to reject the null hypothesis. The data shows no significant relationship between admission type and readmission.
+- **Univariate and bivariate exploration** of continuous and categorical variables, with distributions and visualizations.
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+**Built with:** Python, pandas, SciPy, matplotlib, seaborn, Jupyter.
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+## Files
+
+| File | Description |
+|---|---|
+| [Task 1 - EDA, Exploratory Data Analysis/D207PA1.ipynb](Task%201%20-%20EDA,%20Exploratory%20Data%20Analysis/D207PA1.ipynb) | Jupyter notebook with all code and narrative |
+| [Task 1 - EDA, Exploratory Data Analysis/D207PA1.pdf](Task%201%20-%20EDA,%20Exploratory%20Data%20Analysis/D207PA1.pdf) | The notebook as a PDF report |
+| [Course Materials/](Course%20Materials) | WGU-provided dataset and data dictionary |
+
+## Competencies
+
+- **Data interpretation** (4030.04.01): The graduate interprets central tendency, correlations, and variations to inform organizational decisions.
+- **Conducting parametric testing** (4030.04.02): The graduate conducts parametric hypothesis testing.
+
+---
+
+[← All courses](../README.md)

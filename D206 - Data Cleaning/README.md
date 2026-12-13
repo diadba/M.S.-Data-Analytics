@@ -1,27 +1,36 @@
-Course Overview:
+# D206 – Data Cleaning
 
-Data Cleaning continues building proficiency in the data analytis life cycle with data preparation skills. This course addresses exploring, transforming, and imputing data as well as handling outliers. Learners write code to manipulate, structure, and clean data as well as to reduce features in data sets.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> Data Cleaning continues building proficiency in the data analytics life cycle with data preparation skills. This course addresses exploring, transforming, and imputing data as well as handling outliers. Learners write code to manipulate, structure, and clean data as well as to reduce features in data sets.
+>
+> *WGU course description*
 
-- 4030.3.1: Dimension, Quality Relations, and Limitations.
-	- The graduate predicts potential obstacles in data analytics based on the quality of data provided.
+## Project: Cleaning a Hospital Patient Dataset
 
-- 4030.3.2: Physical Data Models.
-	- The graduate prepares data for analysis to address organizational needs.
+Prepares a raw dataset of 10,000 hospital patients for later analysis, framed around the question: *which factors predict readmission within a month of discharge?*
 
-- 4030.3.3: Table Operations.
-	- The graduate writes reusable code to manipulate and clean data in preparation for analysis.
-<br /><br />
+- **Data quality assessment:** checks for duplicates, missing values (visualized with `missingno`), outliers and inconsistent formatting.
+- **Cleaning:** imputes missing values, treats outliers, and re-expresses categorical variables, with each decision explained and its limitations discussed.
+- **Principal component analysis (PCA)** on the continuous variables to see which ones carry the most variation. Initial days and total charge weighed most heavily on the first component.
 
-Passing Metric:
-This course was satisfied by submission of a perfomance assessment. The submission files can be found in the '*Course Materials*' and '*Task 1 - Data Cleaning*' subrepositories.
-<br /><br />
+**Built with:** Python, pandas, NumPy, SciPy, scikit-learn, matplotlib, seaborn, missingno, Jupyter.
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+## Files
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+| File | Description |
+|---|---|
+| [Task 1 - Data Cleaning/D206PA1.ipynb](Task%201%20-%20Data%20Cleaning/D206PA1.ipynb) | Jupyter notebook with all code and narrative |
+| [Task 1 - Data Cleaning/D206PA1.pdf](Task%201%20-%20Data%20Cleaning/D206PA1.pdf) | The notebook as a PDF report |
+| [Task 1 - Data Cleaning/medical_raw_data_clean.csv](Task%201%20-%20Data%20Cleaning/medical_raw_data_clean.csv) | The cleaned dataset |
+| [Course Materials/](Course%20Materials) | WGU-provided raw dataset and data dictionary |
+
+## Competencies
+
+- **4030.3.1:** The graduate predicts potential obstacles in data analytics based on the quality of data provided.
+- **4030.3.2:** The graduate prepares data for analysis to address organizational needs.
+- **4030.3.3:** The graduate writes reusable code to manipulate and clean data in preparation for analysis.
+
+---
+
+[← All courses](../README.md)

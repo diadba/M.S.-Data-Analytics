@@ -1,21 +1,31 @@
-Course Overview:
+# D214 – Data Analytics Graduate Capstone
 
-The Data Analytics Graduate Capstone allows students to apply the academic and professional abilities developed as a graduate student. This capstone challenges students to integrate skills and knowledge from several program domains into one project.
-<br/><br />
+*Western Governors University, M.S. Data Analytics*
 
-Course Competencies:
+> The Data Analytics Graduate Capstone allows students to apply the academic and professional abilities developed as a graduate student. This capstone challenges students to integrate skills and knowledge from several program domains into one project.
+>
+> *WGU course description*
 
-- 981.1.1: Capstone.
-	- The graduate integrates and synthesizes competencies from across the degree program and thereby demonstrates the ability to participate in and contribute value to the chosen professional field.
-<br /><br />
+## Project: Multiple Linear Regression of Hourly Bike Rentals
 
-Passing Metric:
-This course was satisfied by submission of a contribution study related to the program.
-<br /><br />
+A full research study asking whether environmental and seasonal factors (weather, temperature, humidity, season, time of day and so on) can predict the hourly number of bike rentals.
 
-Transfer Note:
-"GPA: This student completed each of the listed courses with a GPA between 3.0 and 4.0 on a 4.0-scale."
-- Found [here.](https://www.wgu.edu/admissions/transfers.html)
-<br /><br />
+- **Hypothesis:** a multiple linear regression model can explain at least 60% of the variation in hourly rentals, a target based on earlier published work.
+- **Method:** prepares the data (confirming there are no missing values, treating outliers, and removing unneeded variables), then builds and refines an ordinary least squares model, with checks for multicollinearity and the regression assumptions.
+- **Result:** an **R² of 0.805**, meaning about 80.5% of the variation in hourly rentals is explained by the model. That clears the 60% target, so the null hypothesis is rejected. The paper also covers the study's limitations and recommended actions.
 
-All details pertaining to this file, such as overview and competencies are replications from the information available in the course; The associated text is from WGU.
+**Built with:** Python, pandas, statsmodels, scikit-learn, matplotlib, seaborn.
+
+## Files
+
+| File | Description |
+|---|---|
+| [Multiple Linear Regression of Hourly Bike Rentals - Anthony Coots.pdf](Multiple%20Linear%20Regression%20of%20Hourly%20Bike%20Rentals%20-%20Anthony%20Coots.pdf) | Final capstone paper (June 2024) |
+
+## Competencies
+
+- **Capstone** (981.1.1): The graduate integrates and synthesizes competencies from across the degree program and thereby demonstrates the ability to participate in and contribute value to the chosen professional field.
+
+---
+
+[← All courses](../README.md)
